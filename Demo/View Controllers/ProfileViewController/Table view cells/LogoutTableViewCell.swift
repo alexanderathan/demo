@@ -8,7 +8,7 @@
 
 import UIKit
 
-protocol LogoutTableViewCellDelegate: class {
+protocol LogoutTableViewCellDelegate: AnyObject {
     func didPressLogoutButton(sender: LogoutTableViewCell)
 }
 class LogoutTableViewCell: UITableViewCell {

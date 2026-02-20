@@ -8,7 +8,7 @@
 
 import UIKit
 
-protocol RegisterButtonViewDelegate: class {
+protocol RegisterButtonViewDelegate: AnyObject {
     func didPressRegisterButton()
 }
 
