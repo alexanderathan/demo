@@ -21,8 +21,9 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         // MARK: - Networking Environment Settings
         //Networking path choice, here you could easily switch to a dev server or localhost
         TNEnvironment.set(Environment.production)
-        //Comment this if you do not want networking/parsing details
+        #if DEBUG
         TNEnvironment.verbose = true
+        #endif
     
         // MARK: - Keyboard
         IQKeyboardManager.shared().isEnabled = true
